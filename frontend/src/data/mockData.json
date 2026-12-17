@@ -1,0 +1,120 @@
+{
+  "leaveRequests": [
+    {
+      "id": 1,
+      "employeeName": "Alice Johnson",
+      "type": "Vacation",
+      "startDate": "2024-09-15",
+      "endDate": "2024-09-22",
+      "days": 7,
+      "status": "Approved"
+    },
+    {
+      "id": 2,
+      "employeeName": "Bob Smith",
+      "type": "Sick Leave",
+      "startDate": "2024-09-10",
+      "endDate": "2024-09-11",
+      "days": 2,
+      "status": "Pending"
+    },
+    {
+      "id": 3,
+      "employeeName": "Carol Davis",
+      "type": "Personal",
+      "startDate": "2024-09-20",
+      "endDate": "2024-09-20",
+      "days": 1,
+      "status": "Approved"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "role": "Senior Engineer",
+      "department": "Engineering",
+      "email": "alice.johnson@peoplehub.com"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "role": "Product Manager",
+      "department": "Product",
+      "email": "bob.smith@peoplehub.com"
+    },
+    {
+      "id": 3,
+      "name": "Carol Davis",
+      "role": "HR Specialist",
+      "department": "Human Resources",
+      "email": "carol.davis@peoplehub.com"
+    },
+    {
+      "id": 4,
+      "name": "David Chen",
+      "role": "Designer",
+      "department": "Design",
+      "email": "david.chen@peoplehub.com"
+    },
+    {
+      "id": 5,
+      "name": "Emma Wilson",
+      "role": "Finance Analyst",
+      "department": "Finance",
+      "email": "emma.wilson@peoplehub.com"
+    }
+  ],
+  "announcements": [
+    {
+      "id": 1,
+      "title": "Company Outing",
+      "date": "2024-09-20",
+      "content": "Join us for our annual company outing at the outdoor park."
+    },
+    {
+      "id": 2,
+      "title": "New Benefits Package",
+      "date": "2024-09-18",
+      "content": "Exciting new health and wellness benefits now available."
+    },
+    {
+      "id": 3,
+      "title": "Q3 Performance Review",
+      "date": "2024-09-15",
+      "content": "Q3 performance reviews will be conducted starting next week."
+    }
+  ],
+  "policies": [
+    {
+      "id": 1,
+      "title": "Paid Time Off (PTO) Policy",
+      "content": "Employees are entitled to 20 days of paid time off annually. PTO can be used for vacation, personal days, or sick leave. Requests must be submitted at least 2 weeks in advance."
+    },
+    {
+      "id": 2,
+      "title": "Remote Work Policy",
+      "content": "Employees may work remotely up to 3 days per week, subject to manager approval. Core hours are 10 AM - 3 PM in your local timezone."
+    },
+    {
+      "id": 3,
+      "title": "Professional Development",
+      "content": "The company provides $2,000 annually per employee for professional development, training, and certifications."
+    },
+    {
+      "id": 4,
+      "title": "Code of Conduct",
+      "content": "All employees must maintain professional conduct, respect diversity, and treat colleagues with courtesy. Violations may result in disciplinary action."
+    },
+    {
+      "id": 5,
+      "title": "Payroll Schedule",
+      "content": "Salaries are paid bi-weekly on Fridays. Direct deposit is required. Payslips are available online through the HR portal."
+    }
+  ],
+  "stats": {
+    "leaveBalance": 12,
+    "pendingRequests": 2,
+    "nextPayday": "2024-09-27"
+  }
+}

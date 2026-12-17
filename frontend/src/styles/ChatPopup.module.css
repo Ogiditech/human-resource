@@ -1,0 +1,252 @@
+.chatButtonContainer {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 999;
+}
+
+.chatButton {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(46, 139, 118, 0.4);
+  border: none;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.chatButton:hover {
+  background-color: #1f6b5a;
+  box-shadow: 0 6px 16px rgba(46, 139, 118, 0.5);
+  transform: scale(1.05);
+}
+
+.chatButton:active {
+  transform: scale(0.98);
+}
+
+.chatWindow {
+  position: fixed;
+  bottom: 5.5rem;
+  right: 2rem;
+  width: 380px;
+  height: 500px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chatHeader {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chatTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+}
+
+.closeButton:hover {
+  opacity: 0.8;
+}
+
+.messageList {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  overflow-y: auto;
+  background-color: #fafafa;
+}
+
+.messageList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messageList::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.messageList::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.messageList::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.messageBubble {
+  max-width: 85%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  word-wrap: break-word;
+  line-height: 1.4;
+  font-size: 0.9rem;
+}
+
+.messageBubbleUser {
+  align-self: flex-end;
+  background-color: var(--accent-color);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.messageBubbleAgent {
+  align-self: flex-start;
+  background-color: #e8e8e8;
+  color: var(--text-color);
+  border-bottom-left-radius: 4px;
+}
+
+.typingIndicator {
+  align-self: flex-start;
+  padding: 0.75rem 1rem;
+  background-color: #e8e8e8;
+  border-radius: 8px;
+  border-bottom-left-radius: 4px;
+  display: flex;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+.typingDot {
+  width: 6px;
+  height: 6px;
+  background-color: #999;
+  border-radius: 50%;
+  animation: typing 1.4s infinite;
+}
+
+.typingDot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typingDot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing {
+  0%, 60%, 100% {
+    opacity: 0.5;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-8px);
+  }
+}
+
+.inputContainer {
+  padding: 1rem;
+  border-top: 1px solid #e0e4e8;
+  display: flex;
+  gap: 0.5rem;
+  background-color: white;
+  border-radius: 0 0 12px 12px;
+}
+
+.input {
+  flex: 1;
+  border: 1px solid #e0e4e8;
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  resize: none;
+  max-height: 100px;
+}
+
+.input::placeholder {
+  color: #999;
+}
+
+.sendButton {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.sendButton:hover {
+  background-color: #1f6b5a;
+}
+
+.sendButton:active {
+  transform: scale(0.95);
+}
+
+.sendButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .chatWindow {
+    width: calc(100% - 2rem);
+    height: 60vh;
+    right: 1rem;
+    bottom: calc(100% - 2rem);
+  }
+
+  .chatButtonContainer {
+    bottom: 1rem;
+    right: 1rem;
+  }
+
+  .messageBubble {
+    max-width: 90%;
+  }
+}

@@ -1,0 +1,208 @@
+.leaveContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.heading {
+  font-size: 1.75rem;
+  color: var(--primary-color);
+  margin: 0;
+  margin-bottom: 0.5rem;
+}
+
+.formSection {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.formTitle {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin: 0 0 1.5rem 0;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e0e4e8;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: var(--text-color);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(46, 139, 118, 0.1);
+}
+
+.select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e0e4e8;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: var(--text-color);
+  background-color: white;
+  cursor: pointer;
+}
+
+.select:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(46, 139, 118, 0.1);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.submitButton {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.submitButton:hover {
+  background-color: #1f6b5a;
+  box-shadow: 0 4px 12px rgba(46, 139, 118, 0.3);
+}
+
+.submitButton:active {
+  transform: scale(0.98);
+}
+
+.tableSection {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.tableTitle {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin: 0 0 1.5rem 0;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.thead {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e4e8;
+  color: var(--text-color);
+}
+
+.tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.statusApproved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.statusPending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.statusRejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 2rem;
+  color: var(--light-text);
+}
+
+.emptyState p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .leaveContainer {
+    gap: 1.5rem;
+  }
+
+  .formSection,
+  .tableSection {
+    padding: 1.5rem;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+
+  .table {
+    font-size: 0.85rem;
+  }
+
+  .th,
+  .td {
+    padding: 0.75rem;
+  }
+
+  .heading {
+    font-size: 1.3rem;
+  }
+}
